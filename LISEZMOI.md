@@ -18,7 +18,7 @@ Le bulletin est une page du site. À l'envoi, le service gratuit **FormSubmit** 
 - **Mail automatique à l'adhérent·e** : déjà réglé (champ caché `_autoresponse` dans `adhesion.html`). Il part avec chaque envoi, tant que la vérification anti-robot de FormSubmit reste active (elle l'est par défaut, ne pas la couper).
 - **Retour** : après l'envoi, la personne arrive sur `merci.html`.
 - **Anti-spam** : champ piège invisible `_honey` + vérification anti-robot de FormSubmit.
-- **Adresse visible** : l'adresse de réception est lisible dans le code de la page. Le mail d'activation de FormSubmit propose, je crois, un alias à mettre à la place : à vérifier à réception.
+- **Adresse masquée** : le formulaire envoie vers l'alias FormSubmit `4f6712f6ba31ef5ccde731334b5d776e` (fourni dans le mail d'activation), qui renvoie vers la boîte riseup. Formulaire activé le 10/12/2026.
 - **Registre** : chaque bulletin reçu est un mail. Créer un libellé « Adhésions » dans la boîte de l'asso, c'est le registre des membres.
 
 ## 3. Tenir la liste des adhérent·e·s (`adherents.txt`)
