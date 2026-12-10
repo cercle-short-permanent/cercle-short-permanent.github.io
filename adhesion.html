@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhésion — Cercle Révolutionnaire du Short Permanent</title>
+<meta name="claude:search" content="Bulletin d'adhésion gratuite à une association loi 1901 : nom, prénom, mail, pseudo pour la liste publique et cases d'accord, envoyé par mail à l'association. Fond noir, texte en couleur, style des sites perso des années 2000. Aussi appelé formulaire d'inscription ou bulletin d'adhésion.">
+<meta name="description" content="Bulletin d'adhésion gratuite au Cercle Révolutionnaire du Short Permanent.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="in">
+    <a class="marque" href="index.html">CRSP</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html#manifeste">Manifeste</a>
+      <a href="adhesion.html">Adhésion</a>
+      <a href="index.html#adherents">Adhérent·e·s</a>
+      <a href="statuts.html">Statuts</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="sans-filet">
+  <h2>Bulletin d'adhésion</h2>
+  <p class="gratuit">0 €</p>
+  <p class="chapo">L'adhésion est gratuite, pour toutes et tous. Remplissez ce bulletin : il part directement au conseil d'administration, qui valide votre adhésion.</p>
+  <p class="pantalon"><strong>Pas besoin de porter le short toute l'année pour nous rejoindre :</strong> les sympathisant·e·s en pantalon sont les bienvenu·e·s.</p>
+
+  <!-- Les bulletins partent vers cercle-revolutionnaire-du-short@riseup.net via FormSubmit.
+       Au premier envoi, FormSubmit envoie un mail d'activation à cette adresse : cliquer dessus une fois. -->
+  <form class="bulletin" id="bulletin" action="https://formsubmit.co/cercle-revolutionnaire-du-short@riseup.net" method="POST">
+    <!-- réglages FormSubmit -->
+    <input type="hidden" name="_subject" value="Nouvelle adhésion au CRSP">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" id="suite" value="">
+    <input type="hidden" name="_autoresponse" value="Bonjour, nous avons bien reçu votre bulletin d'adhésion au Cercle Révolutionnaire du Short Permanent. L'adhésion est gratuite. Le conseil d'administration la valide dans les prochains jours. Si vous avez demandé à apparaître sur la liste publique des adhérent·e·s, votre nom ou pseudo y sera ajouté après validation. Pour le modifier, le retirer ou quitter l'association, écrivez-nous à cercle-revolutionnaire-du-short@riseup.net. Le short devient l'étendard de notre révolte. Le conseil d'administration du CRSP">
+    <input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <fieldset>
+      <legend>Vous</legend>
+      <p><label for="nom">Nom</label><br><input type="text" id="nom" name="Nom" required maxlength="80" autocomplete="family-name"></p>
+      <p><label for="prenom">Prénom</label><br><input type="text" id="prenom" name="Prénom" required maxlength="80" autocomplete="given-name"></p>
+      <p><label for="mail">Adresse mail</label><br><input type="email" id="mail" name="email" required maxlength="120" autocomplete="email"></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Liste publique des adhérent·e·s</legend>
+      <p><input type="checkbox" id="liste" name="Apparaître sur la liste publique" value="oui">
+        <label for="liste">J'accepte d'apparaître sur la liste publique des adhérent·e·s du site</label></p>
+      <p><label for="pseudo">Sous quel nom ou pseudo ? <span class="note">(facultatif : sans réponse, ce sera votre prénom et l'initiale de votre nom)</span></label><br>
+        <input type="text" id="pseudo" name="Nom ou pseudo affiché" maxlength="40"></p>
+      <p class="note">Case non cochée : vous êtes compté·e parmi les adhérent·e·s, mais votre nom n'apparaît nulle part.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Un message ? <span class="note">(facultatif)</span></legend>
+      <p><label for="message">Un mot pour le conseil d'administration, une question, une envie d'agir&nbsp;:</label><br>
+        <textarea id="message" name="Message" rows="5" maxlength="1500"></textarea></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Vos données</legend>
+      <p><input type="checkbox" id="rgpd" name="Accord données personnelles" value="oui" required>
+        <label for="rgpd">J'ai lu les <a href="mentions.html#donnees">mentions sur mes données personnelles</a> et j'accepte que l'association conserve ces informations pour tenir son registre des membres.</label></p>
+    </fieldset>
+
+    <p class="envoi"><button type="submit" class="btn">Envoyer mon adhésion</button></p>
+    <p class="note">Une page de vérification anti-robot peut s'afficher après l'envoi : c'est normal.</p>
+  </form>
+</section>
+</main>
+
+<footer class="site">
+  <p>Association loi 1901 — Lyon (Rhône) — Contact : cercle-revolutionnaire-du-short@riseup.net</p>
+  <p><a href="statuts.html">Statuts</a> · <a href="mentions.html">Mentions légales et données personnelles</a></p>
+  <p>Site optimisé pour une résolution de 800x600.</p>
+</footer>
+
+<script>
+/* Après l'envoi, FormSubmit renvoie vers merci.html sur ce même site. */
+(function(){
+  var s=document.getElementById('suite');
+  if(s)s.value=location.href.replace(/[#?].*$/,'').replace(/adhesion\.html$/,'')+'merci.html';
+})();
+</script>
+</body>
+</html>

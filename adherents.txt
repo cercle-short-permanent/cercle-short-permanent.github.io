@@ -1,0 +1,8 @@
+# Liste publique des adhérent·e·s du CRSP
+# Une personne par ligne, exactement comme elle a demandé à apparaître (nom ou pseudo).
+# N'y mettre QUE les membres validé·e·s par le CA qui ont coché « apparaître sur la liste ».
+# Une ligne "+ N" ajoute N membres qui ne veulent pas apparaître (comptés, pas nommés).
+# Les lignes qui commencent par # sont ignorées.
+#
+# Adhésions HelloAsso 2024 : aucune n'a donné son accord pour apparaître, donc comptées en anonyme.
++ 13

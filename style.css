@@ -1,0 +1,78 @@
+/* Style sobre, années 2000 : fond noir, texte en couleur, Verdana et Arial */
+body{margin:0 auto;padding:8px 18px 20px;max-width:44em;background:#000;color:#ccffcc;font-family:Verdana,Geneva,Arial,sans-serif;font-size:14px;line-height:1.5}
+a{color:#66ccff;text-decoration:underline}
+a:visited{color:#cc99ff}
+a:hover{color:#ffcc00}
+img{border:0}
+.sr,.skip{position:absolute;left:-9999px}
+.skip:focus{left:0;background:#ffcc00;color:#000}
+
+header.site{margin:0 0 .8em;padding:5px 0;border-bottom:2px solid #ff6600;font-size:13px}
+header.site .in{display:block}
+header.site .marque{font-family:"Arial Black",Arial,sans-serif;color:#ffcc00;text-decoration:none;margin-right:1em;letter-spacing:.05em}
+header.site nav{display:inline}
+header.site nav a+a{border-left:1px solid #ff6600;padding-left:.6em;margin-left:.6em}
+
+.hymne{display:table;margin:.6em auto;padding:3px 8px;background:#111;border:2px outset #888;font-family:"Courier New",Courier,monospace;font-size:12px;color:#ff9900;white-space:nowrap}
+.hymne .titre{margin-right:6px;color:#ffcc00}
+.hymne button{font:12px Arial,sans-serif;width:24px;height:20px;padding:0;margin:0 1px;color:#000;background:#ccc;border:2px outset #eee;cursor:pointer;vertical-align:middle}
+.hymne button:active{border-style:inset}
+.hymne .lcd{display:inline-block;min-width:8.5em;margin:0 6px;padding:1px 5px;background:#001a00;border:1px inset #555;color:#33ff33;text-align:center;vertical-align:middle}
+.hymne input[type=range]{width:60px;height:14px;vertical-align:middle;accent-color:#ff9900}
+.hero{text-align:center;margin:1.2em 0}
+.hero img{width:400px;max-width:92%;height:auto}
+.hero h1{font-family:"Arial Black",Arial,sans-serif;font-weight:400;font-size:2.1em;line-height:1.1;margin:.5em 0 .15em;
+  background:linear-gradient(90deg,#ff3300,#ffcc00,#66ff66,#33ccff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .devise{font-style:italic;color:#ffcc00;margin:.3em 0 1em}
+.btn{display:inline-block;font-family:Arial,sans-serif;font-weight:bold;font-size:13px;color:#000;background:#ffcc00;border:2px outset #ffee88;padding:3px 12px;text-decoration:none}
+.btn:visited{color:#000}
+.btn:hover{color:#000;background:#66ccff;border-color:#bbe6ff}
+.btn.sec{background:#cccccc;border-color:#eeeeee;margin-left:.4em}
+
+main{display:block}
+section{padding:0;margin-top:1.5em;border-top:2px solid #ff6600}
+h2{font-family:"Arial Black",Arial,sans-serif;font-weight:400;font-size:1.5em;margin:.7em 0 .4em;color:#33ccff;text-shadow:2px 2px #003366}
+h2::after{display:none}
+h3{font-family:Arial,sans-serif;font-weight:bold;font-size:1.05em;margin:1.1em 0 .2em;color:#ffcc00}
+p{margin:.7em 0}
+.chapo{color:#ffffff}
+.encart{border:2px solid #ff6600;padding:6px 12px;margin:1.2em 0;color:#ffffcc}
+.gratuit{font-family:"Arial Black",Arial,sans-serif;font-size:2.6em;line-height:1;margin:.2em 0;color:#ff9900;text-shadow:3px 3px #660000}
+section.sans-filet{border-top:0;margin-top:.4em}
+.bulletin fieldset{border:2px groove #ff6600;margin:1em 0;padding:4px 14px 8px}
+.bulletin legend{font-family:"Arial Black",Arial,sans-serif;color:#ffcc00;padding:0 6px}
+.bulletin label{color:#ffffff}
+.bulletin input[type=text],.bulletin input[type=email],.bulletin textarea{width:100%;max-width:24em;font:14px Verdana,Geneva,sans-serif;color:#000;background:#ffffcc;border:2px inset #999;padding:3px 5px;margin-top:2px}
+.bulletin input[type=text]:focus,.bulletin input[type=email]:focus,.bulletin textarea:focus{background:#fff;outline:2px solid #33ccff}
+.bulletin input[type=text],.bulletin input[type=email],.bulletin textarea{box-sizing:border-box}
+.bulletin textarea{max-width:100%;resize:vertical;line-height:1.4}
+.bulletin input:-webkit-autofill,.bulletin textarea:-webkit-autofill{-webkit-box-shadow:0 0 0 40px #ffffcc inset;-webkit-text-fill-color:#000}
+.bulletin legend .note{font-family:Verdana,Geneva,sans-serif;font-size:11px}
+.pantalon{color:#66ff66}
+.pantalon strong{color:#66ff66}
+.bulletin input[type=checkbox]{accent-color:#ff9900;width:15px;height:15px;vertical-align:-2px;margin-right:4px}
+.bulletin .envoi{text-align:center;margin:1.2em 0 .4em}
+.bulletin button.btn{font-size:15px;padding:5px 18px;cursor:pointer}
+.devise-merci{font-style:italic;color:#ffcc00}
+.compteur{margin:.3em 0;color:#ffffcc}
+#nb{font-family:"Arial Black",Arial,sans-serif;font-size:2.2em;color:#66ff66;text-shadow:3px 3px #003300;margin-right:.15em}
+.liste{columns:3 10em;column-gap:1.5em;margin:.8em 0;padding:8px 12px 8px 2em;border:2px solid #ff6600;list-style:square;color:#ffffff}
+.liste li{margin:.15em 0;break-inside:avoid}
+.liste li::marker{color:#ff6600}
+iframe{width:100%;min-height:900px;border:2px solid #33ccff;background:#fff}
+.note{font-size:.9em;color:#ff99cc}
+
+.texte h1{font-family:"Arial Black",Arial,sans-serif;font-weight:400;font-size:2em;margin:.6em 0 .1em;
+  background:linear-gradient(90deg,#ff3300,#ffcc00,#66ff66,#33ccff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.texte .sous{font-style:italic;color:#ffcc00;margin:0 0 1em}
+.texte article{margin:1.3em 0}
+.texte article>h2{font-size:1.25em;border-bottom:1px solid #ff6600}
+.texte ul{padding-left:1.6em}
+.texte li{margin:.35em 0}
+.texte strong{color:#ffcc00}
+
+footer.site{margin-top:2em;padding:6px 0;text-align:center;font-size:11px;color:#ff99cc;border-top:2px solid #ff6600}
+footer.site a{color:#66ccff}
+
+@media (max-width:34rem){.hero h1{font-size:1.7em}.btn.sec{margin:.6em 0 0}}
+@media print{body{background:#fff;color:#000}header.site,footer.site,.hero img,.hymne{display:none}.hero h1,.texte h1{color:#000;background:none}}
