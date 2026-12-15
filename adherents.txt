@@ -4,5 +4,5 @@
 # Une ligne "+ N" ajoute N membres qui ne veulent pas apparaître (comptés, pas nommés).
 # Les lignes qui commencent par # sont ignorées.
 #
-# Adhésions HelloAsso 2024 : aucune n'a donné son accord pour apparaître, donc comptées en anonyme.
-+ 13
+# Chiffre parodique affiché sur le site (le vrai registre des membres est tenu à part, dans la boîte mail de l'asso).
++ 28451

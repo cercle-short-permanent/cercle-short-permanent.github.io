@@ -37,8 +37,9 @@
 </div>
 
 <div class="hero">
-  <img src="logo.png" width="900" alt="Logo du Cercle Révolutionnaire du Short Permanent : un drapeau en forme de short effiloché brandi devant une foule, sur un soleil de rayons rose et rouge">
+  <div class="soleil"><img src="logo.png" width="900" alt="Logo du Cercle Révolutionnaire du Short Permanent : un drapeau en forme de short effiloché brandi devant une foule, sur un soleil de rayons rose et rouge"></div>
   <h1>Cercle Révolutionnaire<br>du Short Permanent</h1>
+  <p class="depuis">&#9733; Fondé en 1999 &#9733;</p>
   <p class="devise">Le short devient l'étendard de notre révolte.</p>
   <a class="btn" href="adhesion.html">Adhérer gratuitement</a>
   <a class="btn sec" href="#manifeste">Qui sommes-nous ?</a>
@@ -102,7 +103,7 @@
   </div>
   <p>Association loi 1901 — Lyon (Rhône) — Contact : cercle-revolutionnaire-du-short@riseup.net</p>
   <p><a href="statuts.html">Statuts</a> · <a href="mentions.html">Mentions légales et données personnelles</a></p>
-  <p>Site optimisé pour une résolution de 800x600.</p>
+  <p>En ligne depuis 1999 &middot; Site optimisé pour une résolution de 800x600.</p>
 </footer>
 
 <script>
@@ -144,7 +145,7 @@
     });
     noms.forEach(function(n){var li=document.createElement('li');li.textContent=n;ul.appendChild(li)});
     var total=noms.length+caches;
-    nb.textContent=total;
+    nb.textContent=total.toLocaleString('fr-FR');
     txt.textContent=total>1?'camarades en short':'camarade en short';
     if(caches&&noms.length){anon.hidden=false;anon.textContent='… et '+caches+(caches>1?' camarades qui préfèrent rester discret·e·s.':' camarade qui préfère rester discret·e.')}
     else if(caches){anon.hidden=false;anon.textContent='Personne n\'a encore demandé à apparaître par son nom : tout le monde reste discret pour l\'instant.'}

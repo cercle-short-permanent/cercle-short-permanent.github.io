@@ -86,6 +86,16 @@ body::after{right:0;--cx:0%}
 body{position:relative;box-shadow:0 0 0 2px #ff6600,0 0 18px 4px #000;background:#000}
 @media (max-width:62em){body::before,body::after{display:none}body{box-shadow:none}}
 
+/* Soleil de rayons derrière le logo : visible sur téléphone (où les rayons latéraux disparaissent) */
+.soleil{position:relative;isolation:isolate;margin:0 -18px;padding:34px 0}
+.soleil::before{content:"";position:absolute;inset:0;z-index:-1;display:none;
+  background:repeating-conic-gradient(from 0deg at 50% 50%,#b30000 0 6deg,#000 6deg 12deg);
+  -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(circle at 50% 50%,#000 62%,transparent 100%);
+  animation:rayons-c 2s steps(1,end) infinite}
+@keyframes rayons-c{50%{background:repeating-conic-gradient(from 6deg at 50% 50%,#b30000 0 6deg,#000 6deg 12deg)}}
+@media (max-width:62em){.soleil::before{display:block}}
+.depuis{font:bold 12px "Courier New",Courier,monospace;color:#ff3333;letter-spacing:.15em;margin:.2em 0 0}
+
 /* Petits boutons 88x31 façon années 2000 */
 .boutons88{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:10px 0 4px}
 .b88{display:inline-flex;align-items:center;justify-content:center;width:88px;height:31px;box-sizing:border-box;border:2px outset #999;font:bold 9px/1.05 Verdana,Geneva,sans-serif;text-align:center;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;overflow:hidden}
