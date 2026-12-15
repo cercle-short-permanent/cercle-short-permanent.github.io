@@ -74,5 +74,34 @@ iframe{width:100%;min-height:900px;border:2px solid #33ccff;background:#fff}
 footer.site{margin-top:2em;padding:6px 0;text-align:center;font-size:11px;color:#ff99cc;border-top:2px solid #ff6600}
 footer.site a{color:#66ccff}
 
+
+/* ===== Décor militant 2000 ===== */
+/* Rayons rouge et noir sur les côtés, qui alternent lentement (1 changement/s, pas de flash rapide) */
+body::before,body::after{content:"";position:fixed;top:0;bottom:0;width:calc((100vw - 48em)/2);z-index:-1;pointer-events:none;
+  background:repeating-conic-gradient(from 0deg at var(--cx) 50%,#b30000 0 6deg,#000 6deg 12deg);
+  animation:rayons 2s steps(1,end) infinite}
+body::before{left:0;--cx:100%}
+body::after{right:0;--cx:0%}
+@keyframes rayons{50%{background:repeating-conic-gradient(from 6deg at var(--cx) 50%,#b30000 0 6deg,#000 6deg 12deg)}}
+body{position:relative;box-shadow:0 0 0 2px #ff6600,0 0 18px 4px #000;background:#000}
+@media (max-width:62em){body::before,body::after{display:none}body{box-shadow:none}}
+
+/* Petits boutons 88x31 façon années 2000 */
+.boutons88{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:10px 0 4px}
+.b88{display:inline-flex;align-items:center;justify-content:center;width:88px;height:31px;box-sizing:border-box;border:2px outset #999;font:bold 9px/1.05 Verdana,Geneva,sans-serif;text-align:center;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;overflow:hidden}
+.b88.r{background:#b30000;color:#fff}
+.b88.n{background:#000;color:#ff3333;border-color:#ff3333}
+.b88.j{background:#ffcc00;color:#000}
+.b88.v{background:#003300;color:#66ff66;border-color:#66ff66}
+.b88.rn{background:linear-gradient(135deg,#b30000 50%,#000 50%);color:#fff;text-shadow:1px 1px #000}
+.b88 .etoile{color:#ffcc00;font-size:12px;margin-right:2px}
+
+/* Puces étoile rouge */
+.texte ul,.liste{list-style:none}
+.texte ul li::before,.liste li::before{content:"\2605 ";color:#e00000}
+.liste li::marker,.texte li::marker{content:""}
+
 @media (max-width:34rem){.hero h1{font-size:1.7em}.btn.sec{margin:.6em 0 0}}
 @media print{body{background:#fff;color:#000}header.site,footer.site,.hero img,.hymne{display:none}.hero h1,.texte h1{color:#000;background:none}}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
