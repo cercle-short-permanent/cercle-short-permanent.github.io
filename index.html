@@ -10,7 +10,7 @@
 <meta property="og:description" content="Le short devient l'étendard de notre révolte. Adhésion gratuite.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#manifeste">Aller au contenu</a>
@@ -37,12 +37,17 @@
 </div>
 
 <div class="hero">
-  <div class="soleil"><img src="logo.png" width="900" alt="Logo du Cercle Révolutionnaire du Short Permanent : un drapeau en forme de short effiloché brandi devant une foule, sur un soleil de rayons rose et rouge"></div>
+  <div class="soleil"><img src="logo.png?v=4" width="900" alt="Logo du Cercle Révolutionnaire du Short Permanent : un drapeau en forme de short effiloché brandi devant une foule, sur un soleil de rayons rose et rouge"></div>
   <h1>Cercle Révolutionnaire<br>du Short Permanent</h1>
-  <p class="depuis">&#9733; Fondé en 1999 &#9733;</p>
+  <p class="depuis">&#9733; SITE OFFICIEL DEPUIS 1999 &#9733;</p>
   <p class="devise">Le short devient l'étendard de notre révolte.</p>
   <a class="btn" href="adhesion.html">Adhérer gratuitement</a>
   <a class="btn sec" href="#manifeste">Qui sommes-nous ?</a>
+</div>
+
+<div class="chantier">
+  <img src="construction.gif?v=4" width="240" height="120" alt="Site en construction : un short en jean à côté d'un cône de chantier">
+  <p>Dernière mise à jour : 15/12/2026 &middot; Ce site est en construction depuis 1999.</p>
 </div>
 
 <main>
@@ -135,7 +140,7 @@
 (function(){
   var ul=document.getElementById('liste'),nb=document.getElementById('nb'),txt=document.getElementById('nb-txt'),anon=document.getElementById('anon');
   if(!ul)return;
-  fetch('adherents.txt',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+  fetch('adherents.txt?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
     var noms=[],caches=0;
     t.split(/\r?\n/).forEach(function(l){
       l=l.trim();if(!l||l.charAt(0)==='#')return;
@@ -148,7 +153,6 @@
     nb.textContent=total.toLocaleString('fr-FR');
     txt.textContent=total>1?'camarades en short':'camarade en short';
     if(caches&&noms.length){anon.hidden=false;anon.textContent='… et '+caches+(caches>1?' camarades qui préfèrent rester discret·e·s.':' camarade qui préfère rester discret·e.')}
-    else if(caches){anon.hidden=false;anon.textContent='Personne n\'a encore demandé à apparaître par son nom : tout le monde reste discret pour l\'instant.'}
     if(!noms.length)ul.hidden=true;
   }).catch(function(){nb.textContent='';txt.textContent='Liste momentanément indisponible.';ul.hidden=true});
 })();

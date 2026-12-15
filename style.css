@@ -1,5 +1,5 @@
 /* Style sobre, années 2000 : fond noir, texte en couleur, Verdana et Arial */
-body{margin:0 auto;padding:8px 18px 20px;max-width:44em;background:#000;color:#ccffcc;font-family:Verdana,Geneva,Arial,sans-serif;font-size:14px;line-height:1.5}
+body{margin:0 auto;padding:8px 18px 20px;max-width:44em;background:#000;color:#ccffcc;font-family:"Times New Roman",Times,serif;font-size:17px;line-height:1.4}
 a{color:#66ccff;text-decoration:underline}
 a:visited{color:#cc99ff}
 a:hover{color:#ffcc00}
@@ -9,7 +9,7 @@ img{border:0}
 
 header.site{margin:0 0 .8em;padding:5px 0;border-bottom:2px solid #ff6600;font-size:13px}
 header.site .in{display:block}
-header.site .marque{font-family:"Arial Black",Arial,sans-serif;color:#ffcc00;text-decoration:none;margin-right:1em;letter-spacing:.05em}
+header.site .marque{font-family:"Times New Roman",Times,serif;font-weight:bold;color:#ffcc00;text-decoration:none;margin-right:1em;letter-spacing:.05em}
 header.site nav{display:inline}
 header.site nav a+a{border-left:1px solid #ff6600;padding-left:.6em;margin-left:.6em}
 
@@ -21,33 +21,33 @@ header.site nav a+a{border-left:1px solid #ff6600;padding-left:.6em;margin-left:
 .hymne input[type=range]{width:60px;height:14px;vertical-align:middle;accent-color:#ff9900}
 .hero{text-align:center;margin:1.2em 0}
 .hero img{width:400px;max-width:92%;height:auto}
-.hero h1{font-family:"Arial Black",Arial,sans-serif;font-weight:400;font-size:2.1em;line-height:1.1;margin:.5em 0 .15em;
+.hero h1{font-family:"Times New Roman",Times,serif;font-weight:bold;font-weight:400;font-size:2.1em;line-height:1.1;margin:.5em 0 .15em;
   background:linear-gradient(90deg,#ff3300,#ffcc00,#66ff66,#33ccff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .devise{font-style:italic;color:#ffcc00;margin:.3em 0 1em}
-.btn{display:inline-block;font-family:Arial,sans-serif;font-weight:bold;font-size:13px;color:#000;background:#ffcc00;border:2px outset #ffee88;padding:3px 12px;text-decoration:none}
+.btn{display:inline-block;font-family:"Times New Roman",Times,serif;font-weight:bold;font-size:13px;color:#000;background:#ffcc00;border:2px outset #ffee88;padding:3px 12px;text-decoration:none}
 .btn:visited{color:#000}
 .btn:hover{color:#000;background:#66ccff;border-color:#bbe6ff}
 .btn.sec{background:#cccccc;border-color:#eeeeee;margin-left:.4em}
 
 main{display:block}
 section{padding:0;margin-top:1.5em;border-top:2px solid #ff6600}
-h2{font-family:"Arial Black",Arial,sans-serif;font-weight:400;font-size:1.5em;margin:.7em 0 .4em;color:#33ccff;text-shadow:2px 2px #003366}
+h2{font-family:"Times New Roman",Times,serif;font-weight:bold;font-weight:400;font-size:1.5em;margin:.7em 0 .4em;color:#33ccff;text-shadow:2px 2px #003366}
 h2::after{display:none}
-h3{font-family:Arial,sans-serif;font-weight:bold;font-size:1.05em;margin:1.1em 0 .2em;color:#ffcc00}
+h3{font-family:"Times New Roman",Times,serif;font-weight:bold;font-size:1.05em;margin:1.1em 0 .2em;color:#ffcc00}
 p{margin:.7em 0}
 .chapo{color:#ffffff}
 .encart{border:2px solid #ff6600;padding:6px 12px;margin:1.2em 0;color:#ffffcc}
-.gratuit{font-family:"Arial Black",Arial,sans-serif;font-size:2.6em;line-height:1;margin:.2em 0;color:#ff9900;text-shadow:3px 3px #660000}
+.gratuit{font-family:"Times New Roman",Times,serif;font-weight:bold;font-size:2.6em;line-height:1;margin:.2em 0;color:#ff9900;text-shadow:3px 3px #660000}
 section.sans-filet{border-top:0;margin-top:.4em}
 .bulletin fieldset{border:2px groove #ff6600;margin:1em 0;padding:4px 14px 8px}
-.bulletin legend{font-family:"Arial Black",Arial,sans-serif;color:#ffcc00;padding:0 6px}
+.bulletin legend{font-family:"Times New Roman",Times,serif;font-weight:bold;color:#ffcc00;padding:0 6px}
 .bulletin label{color:#ffffff}
-.bulletin input[type=text],.bulletin input[type=email],.bulletin textarea{width:100%;max-width:24em;font:14px Verdana,Geneva,sans-serif;color:#000;background:#ffffcc;border:2px inset #999;padding:3px 5px;margin-top:2px}
+.bulletin input[type=text],.bulletin input[type=email],.bulletin textarea{width:100%;max-width:24em;font:16px "Times New Roman",Times,serif;color:#000;background:#ffffcc;border:2px inset #999;padding:3px 5px;margin-top:2px}
 .bulletin input[type=text]:focus,.bulletin input[type=email]:focus,.bulletin textarea:focus{background:#fff;outline:2px solid #33ccff}
 .bulletin input[type=text],.bulletin input[type=email],.bulletin textarea{box-sizing:border-box}
 .bulletin textarea{max-width:100%;resize:vertical;line-height:1.4}
 .bulletin input:-webkit-autofill,.bulletin textarea:-webkit-autofill{-webkit-box-shadow:0 0 0 40px #ffffcc inset;-webkit-text-fill-color:#000}
-.bulletin legend .note{font-family:Verdana,Geneva,sans-serif;font-size:11px}
+.bulletin legend .note{font-size:12px}
 .pantalon{color:#66ff66}
 .pantalon strong{color:#66ff66}
 .bulletin input[type=checkbox]{accent-color:#ff9900;width:15px;height:15px;vertical-align:-2px;margin-right:4px}
@@ -55,14 +55,14 @@ section.sans-filet{border-top:0;margin-top:.4em}
 .bulletin button.btn{font-size:15px;padding:5px 18px;cursor:pointer}
 .devise-merci{font-style:italic;color:#ffcc00}
 .compteur{margin:.3em 0;color:#ffffcc}
-#nb{font-family:"Arial Black",Arial,sans-serif;font-size:2.2em;color:#66ff66;text-shadow:3px 3px #003300;margin-right:.15em}
+#nb{font-family:"Times New Roman",Times,serif;font-weight:bold;font-size:2.2em;color:#66ff66;text-shadow:3px 3px #003300;margin-right:.15em}
 .liste{columns:3 10em;column-gap:1.5em;margin:.8em 0;padding:8px 12px 8px 2em;border:2px solid #ff6600;list-style:square;color:#ffffff}
 .liste li{margin:.15em 0;break-inside:avoid}
 .liste li::marker{color:#ff6600}
 iframe{width:100%;min-height:900px;border:2px solid #33ccff;background:#fff}
 .note{font-size:.9em;color:#ff99cc}
 
-.texte h1{font-family:"Arial Black",Arial,sans-serif;font-weight:400;font-size:2em;margin:.6em 0 .1em;
+.texte h1{font-family:"Times New Roman",Times,serif;font-weight:bold;font-weight:400;font-size:2em;margin:.6em 0 .1em;
   background:linear-gradient(90deg,#ff3300,#ffcc00,#66ff66,#33ccff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .texte .sous{font-style:italic;color:#ffcc00;margin:0 0 1em}
 .texte article{margin:1.3em 0}
@@ -87,14 +87,21 @@ body{position:relative;box-shadow:0 0 0 2px #ff6600,0 0 18px 4px #000;background
 @media (max-width:62em){body::before,body::after{display:none}body{box-shadow:none}}
 
 /* Soleil de rayons derrière le logo : visible sur téléphone (où les rayons latéraux disparaissent) */
-.soleil{position:relative;isolation:isolate;margin:0 -18px;padding:34px 0}
+.soleil{position:relative;isolation:isolate;margin:0 -18px;padding:0}
 .soleil::before{content:"";position:absolute;inset:0;z-index:-1;display:none;
   background:repeating-conic-gradient(from 0deg at 50% 50%,#b30000 0 6deg,#000 6deg 12deg);
   -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(circle at 50% 50%,#000 62%,transparent 100%);
   animation:rayons-c 2s steps(1,end) infinite}
 @keyframes rayons-c{50%{background:repeating-conic-gradient(from 6deg at 50% 50%,#b30000 0 6deg,#000 6deg 12deg)}}
-@media (max-width:62em){.soleil::before{display:block}}
-.depuis{font:bold 12px "Courier New",Courier,monospace;color:#ff3333;letter-spacing:.15em;margin:.2em 0 0}
+@media (max-width:62em){.soleil{padding:34px 0}.soleil::before{display:block}}
+.depuis{display:inline-block;font:bold 15px "Courier New",Courier,monospace;color:#ffff00;background:#b30000;border:3px outset #ff3333;padding:2px 10px;letter-spacing:.12em;margin:.5em 0 .3em}
+
+.chantier{text-align:center;margin:1.2em 0 .4em}
+.chantier img{width:240px;max-width:90%;height:auto;image-rendering:pixelated;border:2px outset #999}
+.chantier p{margin:.2em 0;font:italic 14px "Times New Roman",Times,serif;color:#ffcc00}
+.hero h1{font-style:italic;letter-spacing:.01em}
+h2{font-style:italic}
+footer.site{font-family:"Times New Roman",Times,serif;font-size:13px}
 
 /* Petits boutons 88x31 façon années 2000 */
 .boutons88{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:10px 0 4px}
